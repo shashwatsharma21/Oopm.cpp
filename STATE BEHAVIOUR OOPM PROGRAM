@@ -1,0 +1,26 @@
+#include<iostream>
+using namespace std;
+class car {
+public:
+    string color;
+    float price;
+    void start(){
+        cout<<color<<"car started";
+        cout<<price <<" is the price";
+    }
+};
+int main(){
+    car c1,c2,p1,p2;
+    c1.color = "silver";
+    p1.price = 1300000;
+    c2.color = "white";
+    p2.price = 1700000;
+
+    cout<<"object 1: ";
+    c1.start();
+
+    cout<<"\n object 2: ";
+    c2.start();
+
+    return 0;
+}
